@@ -12,9 +12,10 @@ This project will use two raspberry pi 3 B+ as hardware platforms, along with an
 We plan to source all the components required for this project ourselves.
 
 # Open Source Projects Used
-Along with Buildroot configured for the raspberry pi, we plan to use the bcm2835 C library for the SPI communication part of the project.  
+Along with Buildroot configured for the raspberry pi, we plan to use the SPIdev Linux implementation for the SPI communication part of the project.  
+[SPI dev](https://linux-sunxi.org/SPIdev)
+As a fallback in case we were not able to use this library, we will use the SPI C library to communicate with the LCD.  
 [SPI C Library](http://www.airspayce.com/mikem/bcm2835/)  
-As a fallback in case we were not able to use this library, we will use the spidev implementation of Linux to communicate with the SPI LCD.  
 --todo: Add i2c and socket stuff--  
 
 # Previously Discussed Content  
@@ -50,3 +51,4 @@ SPI communication and LCD interfacing Repository will be hosted at:
 * Prayag Desai: LCD communication and IPC management.
 
 # Schedule Overview:  
+--todo: add link--
