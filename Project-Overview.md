@@ -40,7 +40,7 @@ Buildroot Repository will be hosted at:
 [Link to Repo](https://github.com/cu-ecen-5013/final-project-prayag2010)
 
 Server/Client Application Repository will be hosted at:  
-We request a repository for this.
+[Link to Repo](https://github.com/cu-ecen-5013/final-project-sharanaru)
 
 I2C Communication and IMU sensor fusion Repository will be hosted at:  
 We request a repository for this.
