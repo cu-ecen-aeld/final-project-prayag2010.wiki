@@ -18,7 +18,7 @@ Along with Buildroot configured for the raspberry pi, we plan to use the SPIdev 
 [SPI dev](https://linux-sunxi.org/SPIdev)  
 As a fallback in case we were not able to use this library, we will use the SPI C library to communicate with the LCD.  
 [SPI C Library](http://www.airspayce.com/mikem/bcm2835/)  
-[I2C driver example](https://github.com/raspberrypi/linux/blob/5eeff139ea9135db6e01a58ef613338f1d0899d8/drivers/i2c/i2c-dev.c) 
+[I2C driver example](https://github.com/raspberrypi/linux/blob/5eeff139ea9135db6e01a58ef613338f1d0899d8/drivers/i2c/i2c-dev.c)   
 
 # Previously Discussed Content  
 This project will use parts of the aesdsocket assignment in order to establish communication between the two Raspberry Pis.  
