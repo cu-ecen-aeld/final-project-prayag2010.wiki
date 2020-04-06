@@ -13,7 +13,7 @@ We plan to source all the components required for this project ourselves.
 
 # Open Source Projects Used
 Along with Buildroot configured for the raspberry pi, we plan to use the SPIdev Linux implementation for the SPI communication part of the project.  
-[SPI dev](https://linux-sunxi.org/SPIdev)
+[SPI dev](https://linux-sunxi.org/SPIdev)  
 As a fallback in case we were not able to use this library, we will use the SPI C library to communicate with the LCD.  
 [SPI C Library](http://www.airspayce.com/mikem/bcm2835/)  
 --todo: Add i2c and socket stuff--  
@@ -26,7 +26,7 @@ The project will use the following topic discussed in the class but not covered 
 * Inter-Process Communication using message queues.
 
 The project will use the following new software and hardware components:
-* i2c communication with IMU sensors, and sensor fusion.
+* i2c communication with IMU sensors, and sensor fusion.  
 * SPI communication with the LCD.  
 
 # Shared material  
