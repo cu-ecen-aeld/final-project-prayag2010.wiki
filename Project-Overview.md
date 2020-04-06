@@ -1,5 +1,5 @@
 # Project Overview  
-This project deals with the implementation of a client server model used to read the values from a 9-axis IMU sensor to perform sensor fusion and display the result of the fusion on a  graphical LCD display. The IMU sensor is interfaced with the client which is a Raspberry-Pi 3 using the I2C protocol. The client communicates with the server, another Raspberry-Pi 3 using web sockets and the results are displayed on the graphical LCD interfaced with the server using SPI protocol. 
+This project deals with the implementation of a client server model used to read the values from a 9-axis IMU sensor to perform sensor fusion and display the result of the fusion on a  graphical LCD display. The IMU sensor is interfaced with the client which is a Raspberry-Pi 3 using the I2C protocol. The client communicates with the server, another Raspberry-Pi 3 using web sockets and the results are displayed on the graphical LCD interfaced with the server using SPI protocol. The same image is flashed onto the SD card of both client and server nodes, their roles are reversible and determined at run-time 
 
 ![Block diagram](https://user-images.githubusercontent.com/55450674/78516342-673b3080-7776-11ea-82a8-2e812af50780.jpeg)
 
@@ -7,9 +7,9 @@ This project deals with the implementation of a client server model used to read
 This project will use Buildroot, configured for the raspberry pi 3 B+.
 
 # Hardware Platform
-This project will use two raspberry pi 3 B+ as hardware platforms, along with an MPU6050 IMU, and a BOOSTXL-K350QVG-S1 320 x 240 RGB color LCD.  
+This project will use two raspberry pi 3 B+ as hardware platforms, along with an MPU9250 IMU, and a BOOSTXL-K350QVG-S1 320 x 240 RGB color LCD.  
 [BOOSTXL-K350QVG-S1 LCD Link](http://www.ti.com/tool/BOOSTXL-K350QVG-S1)  
-[MPU6050 Link](https://invensense.tdk.com/products/motion-tracking/6-axis/mpu-6050/)  
+[MPU9250 Link](https://invensense.tdk.com/products/motion-tracking/9-axis/mpu-9250/)  
 
 We plan to source all the components required for this project ourselves.
 
