@@ -1,7 +1,7 @@
 # Project Overview  
 --todo--
 
-![alt text](https://app.diagrams.net?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.drawio#R3ZjfT9swEMf%2FmkrbAyixk1AeIeGXNKSyDtE9msRNLNw4clya7q%2FfuXFoEreUsTIYT7W%2Fts%2Fx5853Vgc4nFUXkhTZtUgoHyAnqQY4GiDkYt%2BHH60sa2XoBLWQSpaYSWthzH5RIzpGnbOElp2JSgiuWNEVY5HnNFYdjUgpFt1pU8G7uxYkpZYwjgm31TuWqMycwnfW%2BiVladbs7DpmZEaayUYoM5KIRUvCZwMcSiFU3ZpVIeUaXsOlXne%2BZfTpwyTN1UsWFPhkejOZRDGr6I13WUWzIDowVh4Jn5sDj6l8pHKAAg5WT%2B91K9WtL99JWdxTKZcHIwZL8FdzLLVsWEkxzxOqt3NgwSJjio4LEuvRBUQHaJmacei50LQ%2Fv%2FkWKhWtWpI5zgUVM6rkEqaYUW9o0JrYQoHpL9aechsta3np2GjEBEf6ZHrNDxoG4R%2FgRBbOkDN9wP8BJ3I%2BGk5s4by6vgVhTPNSbIrR69HtwTHyHRsm7AYpg%2B4GCW6p88gUviTZD1l3N9jjf8nVs7iusjeDtAfytzDSCZuVBSdLC%2BQ74DsK%2Bvx8i99wA7%2FhW%2FFr%2FNkCaHGCdF%2Fo5pTT6kQXImBB88Q0o5iTsmRxFx4gksuJufCrzk%2FdOfSbblS1B6Ol6W1lrIhMqdodCTTpVEHbEy3S%2FgbSjSYpJ4o9dmvnJvxmh5FgOjk2jg68rqOx4x36XSOlmMuYmnXtatczdbTbVA3HMrWKiKej%2F0WQ2LfsCoVWnMAdUN0oKJUUDzQUHFIcjnKR66w1ZZz3JMJZmutQAq9Dxcan%2BkbpO3xiBmYsSfi2lNetLvtIcqh3S4d2lvM2xA56s1saWA4Yj64%2BrwOC%2FnPo3R1wZDtAxA%2BQkND5j3D0eT3h9V9S7%2B0JZL%2BkXl%2BwSkic6tk6thXhB6kzrtMvDq%2BsMv0ns2XojWsMsmuM5deWD81tSUiZrcLd3c%2Fzg1ZMTRob0G6tgt56ke7sfLLU6J878wufNh8r5PDQ70YKfmXIebhrCA33FXLQXf8bUU9f%2F6eDz34D)  
+
 
 # Target Build System
 This project will use Buildroot, configured for the raspberry pi 3 B+.
@@ -18,7 +18,7 @@ Along with Buildroot configured for the raspberry pi, we plan to use the SPIdev 
 [SPI dev](https://linux-sunxi.org/SPIdev)  
 As a fallback in case we were not able to use this library, we will use the SPI C library to communicate with the LCD.  
 [SPI C Library](http://www.airspayce.com/mikem/bcm2835/)  
---todo: Add i2c and socket stuff--  
+[I2C driver example](https://github.com/raspberrypi/linux/blob/5eeff139ea9135db6e01a58ef613338f1d0899d8/drivers/i2c/i2c-dev.c) 
 
 # Previously Discussed Content  
 This project will use parts of the aesdsocket assignment in order to establish communication between the two Raspberry Pis.  
