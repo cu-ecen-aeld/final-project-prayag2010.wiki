@@ -1,6 +1,6 @@
 # Project Overview  
 This project deals with the implementation of a client server model used to read the values from a 9-axis IMU sensor to perform sensor fusion and display the result of the fusion on a  graphical LCD display. The IMU sensor is interfaced with the client which is a Raspberry-Pi 3 using the I2C protocol. The client communicates with the server, another Raspberry-Pi 3 using web sockets and the results are displayed on the graphical LCD interfaced with the server using SPI protocol. 
-
+![Block Diagram](https://ibb.co/7JVJ2Hn)
 
 # Target Build System
 This project will use Buildroot, configured for the raspberry pi 3 B+.
