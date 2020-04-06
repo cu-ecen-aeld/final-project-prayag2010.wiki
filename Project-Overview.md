@@ -55,4 +55,4 @@ We request a repository for this.
 * Prayag Desai: LCD communication and IPC management.
 
 # Schedule Overview:  
---todo: add link--
+Can be found here : https://github.com/cu-ecen-5013/final-project-prayag2010/wiki/Final-Project-Assignment-Schedule
