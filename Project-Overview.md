@@ -65,7 +65,7 @@ I2C Communication and IMU sensor fusion Repository will be hosted at:
 [Link to Repo](https://github.com/cu-ecen-5013/final-project-rahulramaprasad7)
 
 SPI communication and LCD interfacing Repository will be hosted at:  
-We request a repository for this. (Issue regarding this is temporarily posted in the buildroot repository)
+[Link to Repo](https://github.com/cu-ecen-5013/final-project-rahulramaprasad7/tree/lcd)  
 
 # Group Overview
 ## Team project members:  
