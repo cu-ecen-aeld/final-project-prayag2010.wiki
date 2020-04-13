@@ -23,4 +23,3 @@ Please use these status icons for the status column:
 | Sprint 2  | :x: | Sharan Arumugam  | https://github.com/cu-ecen-5013/final-project-sharanaru/issues/1#issuecomment-612747097 |
 | Sprint 2  | :red_circle:  | Sharan Arumugam  | Choosing the best implementation from the ones discussed in https://github.com/cu-ecen-5013/final-project-sharanaru/issues/1 |
 
-No Blockers identified in this developmental stage where each team member's objectives depend solely on their contribution.  
