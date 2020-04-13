@@ -13,10 +13,11 @@ Please use these status icons for the status column:
 
 | Target Milestone  | Status | Owner | Issue Link | 
 | ------------- | ------------- | ------------- | ------------- |
-| Sprint 1  | :heavy_check_mark: | Prayag Desai  | https://github.com/cu-ecen-5013/final-project-prayag2010/issues/1 |
-| Sprint 1  | ❌ | Rahul Ramaprasad  | https://github.com/cu-ecen-5013/final-project-rahulramaprasad7/issues/1 |
+| Sprint 1  | :x:  | Prayag Desai  | https://github.com/cu-ecen-5013/final-project-prayag2010/issues/1 |
+| Sprint 1  | :heavy_check_mark: | Rahul Ramaprasad  | https://github.com/cu-ecen-5013/final-project-rahulramaprasad7/issues/1 |
 | Sprint 1  | ❌ | Sharan Arumugam  | https://github.com/cu-ecen-5013/final-project-sharanaru/issues/1 |
 | Sprint 1  | ❌ | Sharan Arumugam  | https://github.com/cu-ecen-5013/final-project-prayag2010/issues/2 |
 | Sprint 2  | ❌ | Prayag Desai  | https://github.com/cu-ecen-5013/final-project-prayag2010/issues/3|
+| Sprint 2  | ❌ | Rahul Ramaprasad  | https://github.com/cu-ecen-5013/final-project-rahulramaprasad7/issues/2|
 
 No Blockers identified in this developmental stage where each team member's objectives depend solely on their contribution.  
