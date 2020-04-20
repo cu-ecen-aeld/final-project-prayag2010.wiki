@@ -17,8 +17,8 @@ The block diagram attached below shows the connection between the various hardwa
 This project will use Buildroot, configured for the raspberry pi 3 B+.
 
 # Hardware Platform
-This project will use two raspberry pi 3 B+ as hardware platforms, along with an MPU9250 IMU, and a BOOSTXL-K350QVG-S1 320 x 240 RGB color LCD.  
-[BOOSTXL-K350QVG-S1 LCD Link](http://www.ti.com/tool/BOOSTXL-K350QVG-S1)  
+This project will use two raspberry pi 3 B+ as hardware platforms, along with an MPU9250 IMU, and a 1.54" e-paper display.  
+[Waveshare paper link](https://www.waveshare.com/wiki/1.54inch_e-Paper_Module)  
 [MPU9250 Link](https://invensense.tdk.com/products/motion-tracking/9-axis/mpu-9250/)  
 
 We plan to source all the components required for this project ourselves.
@@ -26,28 +26,30 @@ We plan to source all the components required for this project ourselves.
 # Open Source Projects Used
 Along with Buildroot configured for the raspberry pi, we plan to use the SPIdev Linux implementation for the SPI communication part of the project.  
 [SPI dev](https://linux-sunxi.org/SPIdev)  
-As a fallback in case we were not able to use this library, we will use the SPI C library to communicate with the LCD.  
+As a fallback in case we were not able to use this library, we will use the SPI C library to communicate with the display.  
 [SPI C Library](http://www.airspayce.com/mikem/bcm2835/)  
 The link used to refer to the I2C driver  
 [I2C driver example](https://github.com/raspberrypi/linux/blob/5eeff139ea9135db6e01a58ef613338f1d0899d8/drivers/i2c/i2c-dev.c)     
-[Sensor Fusion algorithm reference](https://x-io.co.uk/open-source-imu-and-ahrs-algorithms/)
-
+[Sensor Fusion algorithm reference](https://x-io.co.uk/open-source-imu-and-ahrs-algorithms/)  
+The program used to generate bitmaps for font display on the LCD  
+[Bitmap generator - The Dot Factory](http://www.eran.io/the-dot-factory-an-lcd-font-and-image-generator/)
 
 # Previously Discussed Content  
 This project will use parts of the aesdsocket assignment in order to establish communication between the two Raspberry Pis.  
+This project will use parts of the aesdchar assignment in orger to set up the LCD character driver.  
 
 # New Content  
 The project will use the following topic discussed in the class but not covered in assignments:  
-* Inter-Process Communication using message queues.
+* Inter-Process Communication.
 
 The project will use the following new software and hardware components:
 * i2c communication with IMU sensors, and sensor fusion.  
 * SPI communication with the LCD.  
 
 # Shared material  
-The project will use the following component implemented by Prayag Desai (teammate) in the ECEN 5613 Embedded System Design course:  
-A driver written for the MSP432 for the BOOSTXL-K350QVG-S1 LCD.  
-[LINK](https://github.com/rahulramaprasad7/ESD_FFT)  
+The project will use the following component implemented by Prayag Desai (teammate) for the epaper display:
+A driver written for the waveshare epaper display.  
+[LINK](https://github.com/prayag2010/GRE-TOEFL-e-paper-Countdown-Timer)  
 
 Buildroot setup for Raspberry Pi : [Link](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds)
 
