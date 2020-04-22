@@ -1,8 +1,8 @@
 # Project Overview  
-The main aim of the project is to implement a client server model used to read the values from a 9-axis IMU sensor, perform sensor fusion and display the result of the fusion on a  graphical LCD display. 
+The main aim of the project is to implement a client server model used to read the values from a 9-axis IMU sensor, perform sensor fusion to estimate the orientation of the sensor in terms of 3-axis and display the result of the fusion on a  graphical LCD display. 
 # Goals  
 The goals of the project are  
-- Interface IMU sensor with the client which is a Raspberry-Pi 3 B+ using the I2C protocol and perform sensor fusion on the client side.   
+- Interface IMU sensor with the client which is a Raspberry-Pi 3 B+ using the I2C protocol and perform sensor fusion using Madgwick algorithm to fuse the 9-axis values from the sensor into Euler angles (Roll, pitch, yaw) on the client side.   
 - Establish communication between the client and a server, another Raspberry-Pi 3 B+ using web sockets.  
 - Display the sensor fusion results on the graphical LCD interfaced with the server using SPI protocol.  
 - Using the same boot image for both client and server nodes and determine their roles at run-time.
