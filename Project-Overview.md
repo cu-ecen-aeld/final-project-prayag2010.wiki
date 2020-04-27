@@ -46,8 +46,9 @@ SPI in kernel space
 [SPI](https://linux-sunxi.org/SPIdev)  
 GPIO in kernel space  
 [GPIO](http://derekmolloy.ie/kernel-gpio-programming-buttons-and-leds/)  
-
-
+Socket Broadcast message Setup
+[Server](http://cs.ecs.baylor.edu/~donahoo/practical/CSockets/code/BroadcastSender.c)
+[Client](http://cs.ecs.baylor.edu/~donahoo/practical/CSockets/code/BroadcastReceiver.c)
 # Previously Discussed Content  
 This project will use parts of the aesdsocket assignment in order to establish communication between the two Raspberry Pis.  
 This project will use parts of the aesdchar assignment in orger to set up the display character driver.  
