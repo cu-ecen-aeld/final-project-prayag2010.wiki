@@ -4,7 +4,7 @@ The main aim of the project is to implement a client server model used to read t
 The goals of the project are  
 - Interface IMU sensor with the client which is a Raspberry-Pi 3 B+ using the I2C protocol and perform sensor fusion using Madgwick algorithm to fuse the 9-axis values from the sensor into Euler angles (Roll, pitch, yaw) on the client side.   
 - Establish communication between the client and a server, another Raspberry-Pi 3 B+ using web sockets.  
-- Display the sensor fusion results on the graphical LCD interfaced with the server using SPI protocol.  
+- Display the sensor fusion results on the e-ink LCD interfaced with the server using SPI protocol using a custom made Linux SPI driver.  
 - Using the same boot image for both client and server nodes and determine their roles at run-time.
 # Motivation  
 The main motivation behind this project is to enhance our knowledge on developing linux-based embedded systems by building upon the foundation laid by the Advanced Embedded Software development course and explore newer areas such as interfacing hardware components and implementing serial communication protocols.  
@@ -23,7 +23,7 @@ This project will use two raspberry pi 3 B+ as hardware platforms, along with an
 
 We plan to source all the components required for this project ourselves.
 
-# Open Source Projects Used
+# Open Source Projects & References Used
 Along with Buildroot configured for the raspberry pi, we plan to use the SPIdev Linux implementation for the SPI communication part of the project.  
 [SPI dev](https://linux-sunxi.org/SPIdev)  
 As a fallback in case we were not able to use this library, we will use the SPI C library to communicate with the display.  
@@ -35,11 +35,18 @@ Magnetometer interface tutorial
 MadgwickAHRS sensor fusion algorithm  
 [Sensor Fusion algorithm reference](https://x-io.co.uk/open-source-imu-and-ahrs-algorithms/)  
 The program used to generate bitmaps for font display on the LCD  
-[Bitmap generator - The Dot Factory](http://www.eran.io/the-dot-factory-an-lcd-font-and-image-generator/)
+[Bitmap generator - The Dot Factory](http://www.eran.io/the-dot-factory-an-lcd-font-and-image-generator/)  
+A part of the following code was used to generate the device tree overlay in order to disable spidev0.0  
+[spidev0.0 disable DTO](https://raspberrypi.stackexchange.com/questions/66718/how-to-use-bmp280-spi-kernel-module)  
+Using message queues in Linux   
+[POSIX Message Queue](https://www.softprayog.in/programming/interprocess-communication-using-posix-message-queues-in-linux)  
+Arduino library for the Waveshare e-ink display used  
+[Arduino library](https://github.com/waveshare/e-Paper/tree/master/Arduino/epd1in54)  
+
 
 # Previously Discussed Content  
 This project will use parts of the aesdsocket assignment in order to establish communication between the two Raspberry Pis.  
-This project will use parts of the aesdchar assignment in orger to set up the LCD character driver.  
+This project will use parts of the aesdchar assignment in orger to set up the display character driver.  
 
 # New Content  
 The project will use the following topic discussed in the class but not covered in assignments:  
@@ -47,7 +54,7 @@ The project will use the following topic discussed in the class but not covered 
 
 The project will use the following new software and hardware components:
 * i2c communication with IMU sensors, and sensor fusion.  
-* SPI communication with the LCD.  
+* SPI communication with the LCD & GPIO in the kernel space.  
 
 # Shared material  
 The project will use the following component implemented by Prayag Desai (teammate) for the epaper display:
@@ -78,7 +85,7 @@ SPI communication and LCD interfacing Repository will be hosted at:
 ## Team project members:  
 * Sharan Arumugam: Buildroot repository management, server-client application.  
 * Rahul Ramaprasad: IMU Communication and sensor fusion.   
-* Prayag Desai: LCD communication and IPC management.
+* Prayag Desai: Display communication and userspace display driver interfacing.
 
 # Schedule Overview:  
 Can be found here : https://github.com/cu-ecen-5013/final-project-prayag2010/wiki/Final-Project-Assignment-Schedule
