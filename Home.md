@@ -7,4 +7,4 @@
 ## Team Members
 * Sharan Arumugam: Buildroot repository management, server-client application.
 * Rahul Ramaprasad: IMU Communication and sensor fusion.
-* Prayag Desai: LCD communication and IPC management.
+* Prayag Desai: Kernel display driver development, userspace display driver interfacing.
