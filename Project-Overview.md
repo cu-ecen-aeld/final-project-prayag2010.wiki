@@ -11,7 +11,7 @@ The main motivation behind this project is to enhance our knowledge on developin
 # Block Diagram
 The block diagram attached below shows the connection between the various hardware components and the protocols used for communication between the different components.   
 
-![Block diagram](https://user-images.githubusercontent.com/55450674/78516342-673b3080-7776-11ea-82a8-2e812af50780.jpeg)
+![Block diagram](https://i.ibb.co/ypYZRgg/block-diagram.png)
 
 # Target Build System
 This project will use Buildroot, configured for the raspberry pi 3 B+.
