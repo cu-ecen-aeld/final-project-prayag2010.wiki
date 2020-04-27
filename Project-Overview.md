@@ -42,6 +42,10 @@ Using message queues in Linux
 [POSIX Message Queue](https://www.softprayog.in/programming/interprocess-communication-using-posix-message-queues-in-linux)  
 Arduino library for the Waveshare e-ink display used  
 [Arduino library](https://github.com/waveshare/e-Paper/tree/master/Arduino/epd1in54)  
+SPI in kernel space  
+[SPI](https://linux-sunxi.org/SPIdev)  
+GPIO in kernel space  
+[GPIO](http://derekmolloy.ie/kernel-gpio-programming-buttons-and-leds/)  
 
 
 # Previously Discussed Content  
