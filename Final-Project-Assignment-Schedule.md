@@ -23,5 +23,5 @@ Please use these status icons for the status column:
 | Sprint 2  | :heavy_check_mark:  | Sharan Arumugam  | https://github.com/cu-ecen-5013/final-project-sharanaru/issues/1#issue-594739931 |
 | Sprint 3  | :heavy_check_mark:  | Rahul Ramaprasad  | https://github.com/cu-ecen-5013/final-project-rahulramaprasad7/issues/3 |
 | Sprint 3  | :x:  | Sharan Arumugam   | https://github.com/cu-ecen-5013/final-project-sharanaru/issues/2  |
-| Sprint 3  | :heavy_plus_sign: | Prayag Desai | https://github.com/cu-ecen-5013/final-project-prayag2010/issues/5 |
+| Sprint 3  | :heavy_check_mark: | Prayag Desai | https://github.com/cu-ecen-5013/final-project-prayag2010/issues/5 |
 | Sprint 3 | :heavy_plus_sign: | Sharan Arumugam | https://github.com/cu-ecen-5013/final-project-sharanaru/issues/3 | 
