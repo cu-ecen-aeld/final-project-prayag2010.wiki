@@ -89,7 +89,7 @@ SPI communication and LCD interfacing Repository will be hosted at:
 ## Team project members:  
 * Sharan Arumugam: Buildroot repository management, server-client application.  
 * Rahul Ramaprasad: IMU Communication and sensor fusion.   
-* Prayag Desai: Display communication and userspace display driver interfacing.
+* Prayag Desai: Kernel display driver development, userspace display driver interfacing.
 
 # Schedule Overview:  
 Can be found here : https://github.com/cu-ecen-5013/final-project-prayag2010/wiki/Final-Project-Assignment-Schedule
