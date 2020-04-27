@@ -77,10 +77,10 @@ Support for I2C and SPI as described [here](https://github.com/cu-ecen-5013/buil
 Buildroot Repository will be hosted at:  
 [Link to Repo](https://github.com/cu-ecen-5013/final-project-prayag2010)
 
-Server/Client Application Repository will be hosted at:  
+Server and Script to Choose whether device is Client or Server Application Repository will be hosted at:  
 [Link to Repo](https://github.com/cu-ecen-5013/final-project-sharanaru)
 
-I2C Communication and IMU sensor fusion Repository will be hosted at:  
+Client application, I2C Communication, IMU sensor fusion Repository will be hosted at:  
 [Link to Repo](https://github.com/cu-ecen-5013/final-project-rahulramaprasad7)
 
 SPI communication and LCD interfacing Repository will be hosted at:  
@@ -88,7 +88,7 @@ SPI communication and LCD interfacing Repository will be hosted at:
 
 # Group Overview
 ## Team project members:  
-* Sharan Arumugam: Buildroot repository management, server-client application.  
+* Sharan Arumugam: Buildroot repository management, server,client application, IPC Communication  
 * Rahul Ramaprasad: IMU Communication and sensor fusion.   
 * Prayag Desai: Kernel display driver development, userspace display driver interfacing.
 
