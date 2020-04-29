@@ -2,7 +2,7 @@
 This page provides an overview of Prayag's contribution to the AESD Final Project - Client/Server 9 axis IMU  
 
 # Video Outline
-Click here to view the video.
+Click [here](https://drive.google.com/a/colorado.edu/file/d/1Jx4u8Ja8cGsdeKEqLSCQVE2RWVd-S3lt/view?usp=drivesdk) to view the video.
 
 The video demonstrates:
 * E-paper display initialization on Raspberry Pi boot  
