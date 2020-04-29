@@ -2,7 +2,7 @@
 This page provide's an overview of Sharan Arumugam's contribution to the AESD Final Project.
 
 # Video Outline
-See <TODO: insert link to video>
+[Video](https://drive.google.com/a/colorado.edu/file/d/1-05_9aQe0wbU1EFE_phLwfT5XHSbjDzU/view?usp=drivesdk)
 
 The video demonstrates:
 
