@@ -2,7 +2,7 @@
 This page provides an overview of Rahul's contribution to the AESD Final Project - Client/Server 9 axis IMU  
 
 # Video Outline
-Click here to view the video.
+[Click here to view the video](https://drive.google.com/open?id=1oHBn6ByaIvY6sabf9FopPj_tGpznLVCG)  
 
 The video demonstrates:
 * Sensor fusion of 9-axis IMU sensor  
