@@ -19,7 +19,7 @@ The video demonstrates:
 + Learnt more about IPC communication mechanisms. Experimented with both shared memory and message queue implementations. Finally chose to go with Message queues as they tend to block while there is no entry in the queue to be written/read. 
 + Enabling WiFi support on the Raspberry PI was surprisingly difficult even with multiple guides available, finally resorted to the older generic Wext WLan Linux driver which solved my issues. 
  
-# Lessons Learned
+# Lessons Learnt
 + IPC communication: The different scenarios in which Message queues and Shared memory can be used and details on how they are to be used in applications.
 + UDP broadcast and receive services and in general how host discovery is done for devices either through C code or through using linux utilities like nmap. 
 + Buildroot: While most of the work required for the project was done in class, we had to dig a bit more on how device tree overlay support was to be implemented on Buildroot for the Pi and then used the post-image script to copy in the pre-generated to the existing overlays folder.  
