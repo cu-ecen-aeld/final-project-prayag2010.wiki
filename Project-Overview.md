@@ -13,6 +13,9 @@ The block diagram attached below shows the connection between the various hardwa
 
 ![Block diagram](https://i.ibb.co/ypYZRgg/block-diagram.png)
 
+**Server IP address discovery by Client device**
+
+Once the server application is run it immediately starts a thread which opens a UDP broadcast socket to broadcast its IP to all other devices in the subnet, this thread keeps broadcasting its message until it receives a signal from the main thread that a device has connected through a different TCP socket. The client application is setup in such a way that it once it runs, it tries to receive UDP message containing the IP address to which it should connect to. Once the broadcast message is received, it immediately tries to setup a TCP socket connection to the received IP address which in turn allows the server application on the other device to stop the broadcast thread as soon as it accepts the connection request from client device. This setup can be easily modified to allow for multiple client devices.  
 # Target Build System
 This project will use Buildroot, configured for the raspberry pi 3 B+.
 
