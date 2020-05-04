@@ -5,7 +5,7 @@ The goals of the project are
 - Interface IMU sensor with the client which is a Raspberry-Pi 3 B+ using the I2C protocol and perform sensor fusion using Madgwick algorithm to fuse the 9-axis values from the sensor into Euler angles (Roll, pitch, yaw) on the client side.   
 - Establish communication between the client and a server, another Raspberry-Pi 3 B+ using web sockets.  
 - Display the sensor fusion results on the e-ink LCD interfaced with the server using SPI protocol using a custom made Linux SPI driver.  
-- Using the same boot image for both client and server nodes and determine their roles at run-time.
+- Using the same boot image for both client and server nodes and determine their roles depending on the connected peripheral. Device connected with the E-Ink display ( SPI peripheral) is set to run as the server and device connected with the IMU sensor ( I2c sensor) is set to run as client. A Bash script is created to identify which device is connected using Linux utilities ( I2c-detect and Spi-detect) and run either the server or client application appropriately.   
 # Motivation  
 The main motivation behind this project is to enhance our knowledge on developing linux-based embedded systems by building upon the foundation laid by the Advanced Embedded Software development course and explore newer areas such as interfacing hardware components and implementing serial communication protocols.  
 # Block Diagram
